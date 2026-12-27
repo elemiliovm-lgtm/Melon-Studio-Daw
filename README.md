@@ -1,2 +1,4 @@
-# Melon-Studio-Daw
-My own custom daw, its in spanish for now, next update is a lenguage update, melon studio is 20% fl studio, 70% custom and 10% bandlab
+                                                                               # Melon-Studio-Daw
+
+
+      Melon Studio is a new Daw for android! inspired by fl studio mobile and bandlab, its simple for now, next updates wil be better! Thanks for using my Daw, enjoy!
